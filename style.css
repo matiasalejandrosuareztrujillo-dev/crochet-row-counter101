@@ -1,0 +1,120 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #20232A;
+    font-family: monospace;
+    color: white;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* Título */
+h1 {
+    font-size: clamp(25px, 7vw, 36px);
+    letter-spacing: 2px;
+}
+
+/* Subtítulo */
+.subtitulo {
+    color: #AAAAAA;
+    font-size: 14px;
+}
+
+/* Contador */
+#contador {
+    font-size: clamp(75px, 20vw, 110px);
+    font-weight: bold;
+    color: #00E5FF;
+    margin: 35px 0;
+}
+
+/* Etiqueta */
+.etiqueta-contador {
+    font-size: 13px;
+    color: #AAAAAA;
+    letter-spacing: 2px;
+}
+
+/* Botones principales */
+.botones {
+    display: flex;
+    gap: 15px;
+}
+
+.botones button {
+    flex: 1;
+    padding: 18px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    background: #39414D;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Iluminación individual al presionar */
+.botones button:active {
+    background: #00E5FF;
+    color: #20232A;
+    border-color: #00E5FF;
+    box-shadow: 0 0 15px #00E5FF,
+                0 0 30px #00E5FF;
+    transform: scale(0.95);
+}
+
+/* Efecto al pasar el cursor */
+.botones button:hover {
+    border-color: #00E5FF;
+}
+
+/* Botón reiniciar */
+.reiniciar {
+    margin-top: 15px;
+    width: 100%;
+    padding: 18px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    background: #303640;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.reiniciar:active {
+    background: #00E5FF;
+    color: #20232A;
+    box-shadow: 0 0 15px #00E5FF;
+    transform: scale(0.97);
+}
+
+/* Pie de página */
+footer {
+    margin-top: 30px;
+    color: #AAAAAA;
+    font-size: 11px;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 480px) {
+    .contenedor {
+        width: 95%;
+        padding: 20px 10px;
+    }
+}
